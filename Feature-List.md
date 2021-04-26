@@ -30,6 +30,7 @@ Pixel8, a Medium clone, is a website containing user submitted articles for anyt
 ***
 * Users can add/remove likes to articles
 * Users can add/remove likes to comments 
+* Number of likes will be displayed
 
 ### 6. Hosting on Heroku
 ***
