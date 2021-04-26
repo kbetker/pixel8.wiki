@@ -1,7 +1,7 @@
 # MVP List
 Pixel8, a Medium clone, is a website containing user submitted articles for anything video games. 
-### 1. New account creation
 
+### 1. New account creation
 ***
 * Users can sign up
 * Users can use demo log in before signing up
@@ -9,34 +9,42 @@ Pixel8, a Medium clone, is a website containing user submitted articles for anyt
 * Users cannot add/edit/delete stories without logging in
 
 
-### 1. Stories
-
+### 2. Stories
 ***
 * Users can add/edit/delete stories
 * Users can only edit/delete own stories
 * Should have tags
 
-### 2. Follow feeds/users
-
+### 3. Follow feeds/users
 ***
 * Users can follow feeds/users to display on their homepage
 * Users can unfollow feeds/users
  
 
-### 3. Add comments
-
+### 4. Add comments
 ***
 * Users can add/edit/delete comments own comments
 
 
-### 4. Add likes
-
+### 5. Add likes
 ***
 * Users can add/remove likes to articles
 * Users can add/remove likes to comments 
 
-### 5. Hosting on Heroku
+### 6. Hosting on Heroku
+***
 * Wha?
+
+### 7. Production README
+***
+* Brief explanation of what the app is and does.
+* How to start development environment
+* Technologies used
+* Link to live site
+* Link to Wiki docs
+* Discussion of two features that show off the team's technical abilities
+* Discussion of both challenges faced and the way the team solved them
+* Code snippets to highlight the best code
 
 ## Bonus
 * Add bookmarks
