@@ -48,6 +48,9 @@ Pixel8, a Medium clone, is a website containing user submitted articles for anyt
 * Code snippets to highlight the best code
 
 ## Stretch Goal
+* Bonus: Search across multiple models
+* Bonus: Tag
+-------------------------
 * Add bookmarks
 * Filter by topic/categories
 * Sort by popularity
