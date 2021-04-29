@@ -23,10 +23,10 @@ This page displays a signup form.
 This page displays an article, includes view count, likes, comments, and article genre, has a navigation bar with login/signup or logout buttons. Each
 article has an edit and delete button _if it belongs to the currently logged in user_. Logged in users can like articles and submit comments.
 
-* `GET /articles/:id/comments`
+* `GET /articles/:id/`
 * `POST /articles/:id/comments`
-* `PUT /articles/:id/comments`
-* `DELETE /articles/:id/comments`
+* `PUT /articles/:id/comments/:id`
+* `DELETE /articles/:id/comments/:id`
 * `POST /articles/:id/likes`
 * `DELETE /articles/:id/likes`
 
