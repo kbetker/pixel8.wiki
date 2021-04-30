@@ -13,17 +13,17 @@ This page displays a log in form / about page if logged in
 
 * POST and compare to TABLE pixel_users (when not logged in)
   * username -> POST /api/pixel_users/login/username
-  * hashedPassword -> /api/pixel_users/login/password
+  * hashedPassword -> POST /api/pixel_users/login/password
 
 ***
 
 ## /signup
 ### Sign up page
 * POST to TABLE pixel_users (when not logged in)
-  * Full Name to: full_name -> /api/pixel_users/new
-  * Username to: username -> /api/pixel_users/new
-  * Email to: email -> /api/pixel_users/new
-  * Password to: hashedPassword -> /api/pixel_users/new
+  * Full Name to: full_name -> POST /api/pixel_users/new
+  * Username to: username -> POST /api/pixel_users/new
+  * Email to: email -> POST /api/pixel_users/new
+  * Password to: hashedPassword -> POST /api/pixel_users/new
   * Re-enter Password: check with Password 
 
 ***
@@ -34,13 +34,14 @@ This page displays a log in form / about page if logged in
   * Article Title: -> GET /api/pixel_stories/:id/title
   * Article Picture: -> GET /api/pixel_stories/:id/image_url
   * Article body: -> GET /api/pixel_stories/:id/body
-  * Likes: -> GET /api/pixel_likes/:pixel_story_id/likes
-  * Comments: -> GET /api/pixel_comments/:pixel_story_id/comments
+  * Likes: -> GET /api/pixel_stories/:id/:pixel_likes ??? Query
+  * Comments: -> GET /api/pixel_stories/:id/:pixel_comments
 
 **For logged in users**
-  * Likes: -> POST /api/pixel_likes/:pixel_story_id/likes
-  * Comments add: -> POST /api/pixel_comments/:pixel_story_id/new/comments
-  * Comments edit: -> PUT /api/pixel_comments/:pixel_story_id/comments
+  * Likes: -> POST /api/pixel_likes/:pixel_story_id/likes ??? 
+  * Likes Undo: -> Delete /api/pixel_likes/:pixel_story_id/likes ???
+  * Comments add: -> POST /api/pixel_stories/:id/pixel_comments/
+  * Comments edit: -> PUT /api/pixel_stories/:id/pixel_comments/:id
 
 ***
 
