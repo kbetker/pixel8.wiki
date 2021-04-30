@@ -1,1 +1,1 @@
-![](http://kevinbetker.com/pixel8/images/schema.jpg)
+![](http://kevinbetker.com/pixel8/images/schema.png)
