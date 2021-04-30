@@ -48,3 +48,4 @@ This page displays a form for creating a new article, includes a navigation bar 
 ## `/about`
 
 This page displays information about the functionality of the site as well as its creators
+* `GET /about`
