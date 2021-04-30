@@ -15,6 +15,8 @@ This page displays a log in form / about page if logged in
   * username -> POST /api/pixel_users/login/username
   * hashedPassword -> /api/pixel_users/login/password
 
+***
+
 ## /signup
 ### Sign up page
 * POST to TABLE pixel_users (when not logged in)
@@ -24,6 +26,8 @@ This page displays a log in form / about page if logged in
   * Password to: hashedPassword -> /api/pixel_users/new
   * Re-enter Password: check with Password 
 
+***
+
 ## /articles
 ### Article page
 * GET from TABLE pixel_stories, pixel_likes, pixel_comments, pixel_genres, pixel_categories
@@ -32,11 +36,12 @@ This page displays a log in form / about page if logged in
   * Article body: -> GET /api/pixel_stories/:id/body
   * Likes: -> GET /api/pixel_likes/:pixel_story_id/likes
   * Comments: -> GET /api/pixel_comments/:pixel_story_id/comments
-***
 ****For logged in users
   * Likes: -> POST /api/pixel_likes/:pixel_story_id/likes
   * Comments add: -> POST /api/pixel_comments/:pixel_story_id/new/comments
   * Comments edit: -> PUT /api/pixel_comments/:pixel_story_id/comments
+
+***
 
 ## /
 ### Home Page
@@ -46,6 +51,8 @@ This page displays a log in form / about page if logged in
   * Article Picture: -> GET /api/pixel_stories/:id/image_url
   * Article Summary: -> GET /api/pixel_stories/:id/summary
   * (Stretch: For logged in users, change feed by followed users and topics)
+
+***
 
 ## /submit
 ### Article Submission Page
