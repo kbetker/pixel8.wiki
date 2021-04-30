@@ -36,6 +36,7 @@ This page displays a log in form / about page if logged in
   * Article body: -> GET /api/pixel_stories/:id/body
   * Likes: -> GET /api/pixel_likes/:pixel_story_id/likes
   * Comments: -> GET /api/pixel_comments/:pixel_story_id/comments
+
 ****For logged in users
   * Likes: -> POST /api/pixel_likes/:pixel_story_id/likes
   * Comments add: -> POST /api/pixel_comments/:pixel_story_id/new/comments
