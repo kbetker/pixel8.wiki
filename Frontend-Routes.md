@@ -44,3 +44,7 @@ This page displays a form for creating a new article, includes a navigation bar 
 * `POST /submit`
 * `PUT /submit/:id`
 * `DELETE /submit/:id`
+
+## `/about`
+
+This page displays information about the functionality of the site as well as its creators
