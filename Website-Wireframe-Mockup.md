@@ -11,4 +11,4 @@
 ![](http://kevinbetker.com/pixel8/images/webMockup-login.png)
 
 # '/submit'
-![](http://kevinbetker.com/pixel8/images/webMockup-new_article.png)
+![](http://kevinbetker.com/pixel8/images/webMockup-new_article2.png)
