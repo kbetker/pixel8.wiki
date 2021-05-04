@@ -59,3 +59,4 @@ Pixel8, a Medium clone, is a website containing user submitted articles for anyt
 * Sort by newest
 * Users can block certain topics/categories/users
 * Users can disable comments 
+* Users can either upload pictures, or we can have a bunch of default avatars to pick from
