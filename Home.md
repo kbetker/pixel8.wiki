@@ -1,5 +1,6 @@
 # Welcome to the Pixel8 wiki!
 
+For more details about our project, check out the pages on the left! -->
 ## This project was completed by:
 ### Backend Master - [Felipe Araujo](https://github.com/f-q-a)
 Work done: 
@@ -28,5 +29,3 @@ Work done:
 * Front/Backend: About page
 * Frontend: Users Signup
 * Front/Backend: User edit pages
-
-For more details about our project, check out the pages on the left! -->
