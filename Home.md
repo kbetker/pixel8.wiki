@@ -11,6 +11,7 @@ Work done:
 
 ### Frontend God - [Kevin Betker](https://github.com/kbetker)
 Work done: 
+* Mockup, design, logos etc.
 * Frontend: User Login
 * Frontend: About page touchup
 * Frontend: Story submit touchup
