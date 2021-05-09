@@ -1,6 +1,6 @@
 # Welcome to the Pixel8 wiki!
 
-For more details about our project, check out the pages on the left! -->
+For more details about our project, check out the pages on the right! -->
 ## This project was completed by:
 ### Backend Master - [Felipe Araujo](https://github.com/f-q-a)
 Work done: 
